@@ -1,0 +1,709 @@
+=== Training started at 2026-05-12 15:06:41 ===
+[15:06:41] --- Starting Incremental Training (Chunk 10) ---
+[15:06:41] Reading 3.8GB nested dataset into RAM (takes ~25 seconds)...
+[15:07:37] Found 270794 valid INP/OUT image pairs in memory!
+[15:07:37] Loading chunk 10: pairs 200000 to 220000 (20000 images)...
+[15:07:37] Loading existing weights from pipeline_artifacts\unet_stress_predictor.pth...
+[15:07:41] --- Epoch 1/3 starting (2500 batches) ---
+[15:07:50]   Epoch 1 | Batch 50/2500 (2%) | Loss: 0.0011 | Avg: 0.0007 | ETA: 430s
+[15:07:58]   Epoch 1 | Batch 100/2500 (4%) | Loss: 0.0013 | Avg: 0.0008 | ETA: 404s
+[15:08:06]   Epoch 1 | Batch 150/2500 (6%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 394s
+[15:08:14]   Epoch 1 | Batch 200/2500 (8%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 386s
+[15:08:23]   Epoch 1 | Batch 250/2500 (10%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 381s
+[15:08:32]   Epoch 1 | Batch 300/2500 (12%) | Loss: 0.0011 | Avg: 0.0008 | ETA: 378s
+[15:08:42]   Epoch 1 | Batch 350/2500 (14%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 375s
+[15:08:50]   Epoch 1 | Batch 400/2500 (16%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 365s
+[15:08:59]   Epoch 1 | Batch 450/2500 (18%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 355s
+[15:09:07]   Epoch 1 | Batch 500/2500 (20%) | Loss: 0.0004 | Avg: 0.0008 | ETA: 346s
+[15:09:16]   Epoch 1 | Batch 550/2500 (22%) | Loss: 0.0004 | Avg: 0.0008 | ETA: 338s
+[15:09:25]   Epoch 1 | Batch 600/2500 (24%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 329s
+[15:09:33]   Epoch 1 | Batch 650/2500 (26%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 321s
+[15:09:42]   Epoch 1 | Batch 700/2500 (28%) | Loss: 0.0014 | Avg: 0.0008 | ETA: 313s
+[15:09:51]   Epoch 1 | Batch 750/2500 (30%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 305s
+[15:10:00]   Epoch 1 | Batch 800/2500 (32%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 296s
+[15:10:09]   Epoch 1 | Batch 850/2500 (34%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 288s
+[15:10:18]   Epoch 1 | Batch 900/2500 (36%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 279s
+[15:10:27]   Epoch 1 | Batch 950/2500 (38%) | Loss: 0.0015 | Avg: 0.0008 | ETA: 270s
+[15:10:35]   Epoch 1 | Batch 1000/2500 (40%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 262s
+[15:10:44]   Epoch 1 | Batch 1050/2500 (42%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 253s
+[15:10:53]   Epoch 1 | Batch 1100/2500 (44%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 244s
+[15:11:01]   Epoch 1 | Batch 1150/2500 (46%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 235s
+[15:11:10]   Epoch 1 | Batch 1200/2500 (48%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 227s
+[15:11:19]   Epoch 1 | Batch 1250/2500 (50%) | Loss: 0.0013 | Avg: 0.0008 | ETA: 218s
+[15:11:27]   Epoch 1 | Batch 1300/2500 (52%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 209s
+[15:11:36]   Epoch 1 | Batch 1350/2500 (54%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 201s
+[15:11:45]   Epoch 1 | Batch 1400/2500 (56%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 191s
+[15:11:53]   Epoch 1 | Batch 1450/2500 (58%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 182s
+[15:12:01]   Epoch 1 | Batch 1500/2500 (60%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 174s
+[15:12:10]   Epoch 1 | Batch 1550/2500 (62%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 165s
+[15:12:19]   Epoch 1 | Batch 1600/2500 (64%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 156s
+[15:12:28]   Epoch 1 | Batch 1650/2500 (66%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 148s
+[15:12:37]   Epoch 1 | Batch 1700/2500 (68%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 139s
+[15:12:47]   Epoch 1 | Batch 1750/2500 (70%) | Loss: 0.0016 | Avg: 0.0008 | ETA: 131s
+[15:12:56]   Epoch 1 | Batch 1800/2500 (72%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 122s
+[15:13:04]   Epoch 1 | Batch 1850/2500 (74%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 114s
+[15:13:12]   Epoch 1 | Batch 1900/2500 (76%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 105s
+[15:13:22]   Epoch 1 | Batch 1950/2500 (78%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 96s
+[15:13:31]   Epoch 1 | Batch 2000/2500 (80%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 88s
+[15:13:40]   Epoch 1 | Batch 2050/2500 (82%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 79s
+[15:13:49]   Epoch 1 | Batch 2100/2500 (84%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 70s
+[15:13:57]   Epoch 1 | Batch 2150/2500 (86%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 61s
+[15:14:06]   Epoch 1 | Batch 2200/2500 (88%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 53s
+[15:14:15]   Epoch 1 | Batch 2250/2500 (90%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 44s
+[15:14:24]   Epoch 1 | Batch 2300/2500 (92%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 35s
+[15:14:34]   Epoch 1 | Batch 2350/2500 (94%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 26s
+[15:14:44]   Epoch 1 | Batch 2400/2500 (96%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 18s
+[15:14:53]   Epoch 1 | Batch 2450/2500 (98%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 9s
+[15:15:02]   Epoch 1 | Batch 2500/2500 (100%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 0s
+[15:15:02] [+] Chunk 10 | Epoch 1 DONE | Avg Loss: 0.0008 | Time: 441s
+[15:15:02] --- Epoch 2/3 starting (2500 batches) ---
+[15:15:11]   Epoch 2 | Batch 50/2500 (2%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 416s
+[15:15:19]   Epoch 2 | Batch 100/2500 (4%) | Loss: 0.0010 | Avg: 0.0007 | ETA: 404s
+[15:15:27]   Epoch 2 | Batch 150/2500 (6%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 396s
+[15:15:36]   Epoch 2 | Batch 200/2500 (8%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 387s
+[15:15:44]   Epoch 2 | Batch 250/2500 (10%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 379s
+[15:15:53]   Epoch 2 | Batch 300/2500 (12%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 369s
+[15:16:01]   Epoch 2 | Batch 350/2500 (14%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 362s
+[15:16:10]   Epoch 2 | Batch 400/2500 (16%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 355s
+[15:16:18]   Epoch 2 | Batch 450/2500 (18%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 347s
+[15:16:27]   Epoch 2 | Batch 500/2500 (20%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 339s
+[15:16:35]   Epoch 2 | Batch 550/2500 (22%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 330s
+[15:16:44]   Epoch 2 | Batch 600/2500 (24%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 321s
+[15:16:52]   Epoch 2 | Batch 650/2500 (26%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 314s
+[15:17:01]   Epoch 2 | Batch 700/2500 (28%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 305s
+[15:17:10]   Epoch 2 | Batch 750/2500 (30%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 298s
+[15:17:18]   Epoch 2 | Batch 800/2500 (32%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 289s
+[15:17:27]   Epoch 2 | Batch 850/2500 (34%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 281s
+[15:17:36]   Epoch 2 | Batch 900/2500 (36%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 273s
+[15:17:45]   Epoch 2 | Batch 950/2500 (38%) | Loss: 0.0012 | Avg: 0.0007 | ETA: 265s
+[15:17:54]   Epoch 2 | Batch 1000/2500 (40%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 258s
+[15:18:03]   Epoch 2 | Batch 1050/2500 (42%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 250s
+[15:18:12]   Epoch 2 | Batch 1100/2500 (44%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 241s
+[15:18:20]   Epoch 2 | Batch 1150/2500 (46%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 233s
+[15:18:29]   Epoch 2 | Batch 1200/2500 (48%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 224s
+[15:18:38]   Epoch 2 | Batch 1250/2500 (50%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 216s
+[15:18:47]   Epoch 2 | Batch 1300/2500 (52%) | Loss: 0.0011 | Avg: 0.0007 | ETA: 208s
+[15:18:56]   Epoch 2 | Batch 1350/2500 (54%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 199s
+[15:19:05]   Epoch 2 | Batch 1400/2500 (56%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 191s
+[15:19:14]   Epoch 2 | Batch 1450/2500 (58%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 182s
+[15:19:23]   Epoch 2 | Batch 1500/2500 (60%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 174s
+[15:19:32]   Epoch 2 | Batch 1550/2500 (62%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 165s
+[15:19:41]   Epoch 2 | Batch 1600/2500 (64%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 157s
+[15:19:49]   Epoch 2 | Batch 1650/2500 (66%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 148s
+[15:19:58]   Epoch 2 | Batch 1700/2500 (68%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 139s
+[15:20:07]   Epoch 2 | Batch 1750/2500 (70%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 130s
+[15:20:15]   Epoch 2 | Batch 1800/2500 (72%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 122s
+[15:20:25]   Epoch 2 | Batch 1850/2500 (74%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 113s
+[15:20:34]   Epoch 2 | Batch 1900/2500 (76%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 105s
+[15:20:43]   Epoch 2 | Batch 1950/2500 (78%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 96s
+[15:20:52]   Epoch 2 | Batch 2000/2500 (80%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 88s
+[15:21:02]   Epoch 2 | Batch 2050/2500 (82%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 79s
+[15:21:10]   Epoch 2 | Batch 2100/2500 (84%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 70s
+[15:21:20]   Epoch 2 | Batch 2150/2500 (86%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 61s
+[15:21:28]   Epoch 2 | Batch 2200/2500 (88%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 53s
+[15:21:38]   Epoch 2 | Batch 2250/2500 (90%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 44s
+[15:21:46]   Epoch 2 | Batch 2300/2500 (92%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 35s
+[15:21:54]   Epoch 2 | Batch 2350/2500 (94%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 26s
+[15:22:03]   Epoch 2 | Batch 2400/2500 (96%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 18s
+[15:22:11]   Epoch 2 | Batch 2450/2500 (98%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 9s
+[15:22:19]   Epoch 2 | Batch 2500/2500 (100%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 0s
+[15:22:19] [+] Chunk 10 | Epoch 2 DONE | Avg Loss: 0.0007 | Time: 437s
+[15:22:19] --- Epoch 3/3 starting (2500 batches) ---
+[15:22:28]   Epoch 3 | Batch 50/2500 (2%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 408s
+[15:22:37]   Epoch 3 | Batch 100/2500 (4%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 410s
+[15:22:45]   Epoch 3 | Batch 150/2500 (6%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 399s
+[15:22:54]   Epoch 3 | Batch 200/2500 (8%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 396s
+[15:23:03]   Epoch 3 | Batch 250/2500 (10%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 389s
+[15:23:12]   Epoch 3 | Batch 300/2500 (12%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 382s
+[15:23:20]   Epoch 3 | Batch 350/2500 (14%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 375s
+[15:23:29]   Epoch 3 | Batch 400/2500 (16%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 364s
+[15:23:37]   Epoch 3 | Batch 450/2500 (18%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 353s
+[15:23:45]   Epoch 3 | Batch 500/2500 (20%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 342s
+[15:23:53]   Epoch 3 | Batch 550/2500 (22%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 332s
+[15:24:01]   Epoch 3 | Batch 600/2500 (24%) | Loss: 0.0003 | Avg: 0.0007 | ETA: 323s
+[15:24:10]   Epoch 3 | Batch 650/2500 (26%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 314s
+[15:24:18]   Epoch 3 | Batch 700/2500 (28%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 304s
+[15:24:26]   Epoch 3 | Batch 750/2500 (30%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 295s
+[15:24:34]   Epoch 3 | Batch 800/2500 (32%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 285s
+[15:24:42]   Epoch 3 | Batch 850/2500 (34%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 276s
+[15:24:50]   Epoch 3 | Batch 900/2500 (36%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 268s
+[15:24:59]   Epoch 3 | Batch 950/2500 (38%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 260s
+[15:25:08]   Epoch 3 | Batch 1000/2500 (40%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 253s
+[15:25:18]   Epoch 3 | Batch 1050/2500 (42%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 246s
+[15:25:27]   Epoch 3 | Batch 1100/2500 (44%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 239s
+[15:25:36]   Epoch 3 | Batch 1150/2500 (46%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 230s
+[15:25:44]   Epoch 3 | Batch 1200/2500 (48%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 222s
+[15:25:53]   Epoch 3 | Batch 1250/2500 (50%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 214s
+[2026-05-13 11:52:12] === Session started at 2026-05-13 11:52:12 ===
+[2026-05-13 11:52:12] --- Resuming Incremental Training (Chunk 10, Epoch 3) ---
+[2026-05-13 11:52:12] Reading 3.8GB nested dataset into RAM (takes ~25 seconds)...
+[2026-05-13 11:52:28] === Session started at 2026-05-13 11:52:28 ===
+[2026-05-13 11:52:28] --- Resuming Incremental Training (Chunk 10, Epoch 3) ---
+[2026-05-13 11:52:28] Reading 3.8GB nested dataset into RAM (takes ~25 seconds)...
+[2026-05-13 11:53:04] === Session started at 2026-05-13 11:53:04 ===
+[2026-05-13 11:53:04] --- Resuming Incremental Training (Chunk 10, Epoch 3) ---
+[2026-05-13 11:53:04] Reading 3.8GB nested dataset into RAM (takes ~25 seconds)...
+[2026-05-13 11:53:41] Found 270794 valid INP/OUT image pairs in memory!
+[2026-05-13 11:53:41] Loading chunk 10: pairs 200000 to 220000 (20000 images)...
+[2026-05-13 11:53:41] Loading existing weights from pipeline_artifacts\unet_stress_predictor.pth...
+[2026-05-13 11:53:45] --- Epoch 3/3 starting (2500 batches) ---
+[2026-05-13 11:53:54]   Epoch 3 | Batch 50/2500 (2%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 426s
+[2026-05-13 11:54:01]   Epoch 3 | Batch 100/2500 (4%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 383s
+[2026-05-13 11:54:08]   Epoch 3 | Batch 150/2500 (6%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 364s
+[2026-05-13 11:54:16]   Epoch 3 | Batch 200/2500 (8%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 350s
+[2026-05-13 11:54:23]   Epoch 3 | Batch 250/2500 (10%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 339s
+[2026-05-13 11:54:30]   Epoch 3 | Batch 300/2500 (12%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 329s
+[2026-05-13 11:54:37]   Epoch 3 | Batch 350/2500 (14%) | Loss: 0.0004 | Avg: 0.0008 | ETA: 320s
+[2026-05-13 11:54:45]   Epoch 3 | Batch 400/2500 (16%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 312s
+[2026-05-13 11:54:52]   Epoch 3 | Batch 450/2500 (18%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 303s
+[2026-05-13 11:54:59]   Epoch 3 | Batch 500/2500 (20%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 295s
+[2026-05-13 11:55:06]   Epoch 3 | Batch 550/2500 (22%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 287s
+[2026-05-13 11:55:14]   Epoch 3 | Batch 600/2500 (24%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 280s
+[2026-05-13 11:55:21]   Epoch 3 | Batch 650/2500 (26%) | Loss: 0.0011 | Avg: 0.0008 | ETA: 272s
+[2026-05-13 11:55:28]   Epoch 3 | Batch 700/2500 (28%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 264s
+[2026-05-13 11:55:35]   Epoch 3 | Batch 750/2500 (30%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 257s
+[2026-05-13 11:55:42]   Epoch 3 | Batch 800/2500 (32%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 249s
+[2026-05-13 11:55:50]   Epoch 3 | Batch 850/2500 (34%) | Loss: 0.0017 | Avg: 0.0008 | ETA: 242s
+[2026-05-13 11:55:57]   Epoch 3 | Batch 900/2500 (36%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 234s
+[2026-05-13 11:56:04]   Epoch 3 | Batch 950/2500 (38%) | Loss: 0.0004 | Avg: 0.0008 | ETA: 227s
+[2026-05-13 11:56:11]   Epoch 3 | Batch 1000/2500 (40%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 219s
+[2026-05-13 11:56:19]   Epoch 3 | Batch 1050/2500 (42%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 212s
+[2026-05-13 11:56:26]   Epoch 3 | Batch 1100/2500 (44%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 205s
+[2026-05-13 11:56:33]   Epoch 3 | Batch 1150/2500 (46%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 197s
+[2026-05-13 11:56:41]   Epoch 3 | Batch 1200/2500 (48%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 190s
+[2026-05-13 11:56:48]   Epoch 3 | Batch 1250/2500 (50%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 183s
+[2026-05-13 11:56:55]   Epoch 3 | Batch 1300/2500 (52%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 175s
+[2026-05-13 11:57:02]   Epoch 3 | Batch 1350/2500 (54%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 168s
+[2026-05-13 11:57:10]   Epoch 3 | Batch 1400/2500 (56%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 161s
+[2026-05-13 11:57:17]   Epoch 3 | Batch 1450/2500 (58%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 153s
+[2026-05-13 11:57:24]   Epoch 3 | Batch 1500/2500 (60%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 146s
+[2026-05-13 11:57:31]   Epoch 3 | Batch 1550/2500 (62%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 139s
+[2026-05-13 11:57:39]   Epoch 3 | Batch 1600/2500 (64%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 131s
+[2026-05-13 11:57:46]   Epoch 3 | Batch 1650/2500 (66%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 124s
+[2026-05-13 11:57:53]   Epoch 3 | Batch 1700/2500 (68%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 117s
+[2026-05-13 11:58:00]   Epoch 3 | Batch 1750/2500 (70%) | Loss: 0.0004 | Avg: 0.0008 | ETA: 109s
+[2026-05-13 11:58:08]   Epoch 3 | Batch 1800/2500 (72%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 102s
+[2026-05-13 11:58:15]   Epoch 3 | Batch 1850/2500 (74%) | Loss: 0.0011 | Avg: 0.0008 | ETA: 95s
+[2026-05-13 11:58:22]   Epoch 3 | Batch 1900/2500 (76%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 87s
+[2026-05-13 11:58:30]   Epoch 3 | Batch 1950/2500 (78%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 80s
+[2026-05-13 11:58:37]   Epoch 3 | Batch 2000/2500 (80%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 73s
+[2026-05-13 11:58:44]   Epoch 3 | Batch 2050/2500 (82%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 66s
+[2026-05-13 11:58:52]   Epoch 3 | Batch 2100/2500 (84%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 58s
+[2026-05-13 11:58:59]   Epoch 3 | Batch 2150/2500 (86%) | Loss: 0.0015 | Avg: 0.0008 | ETA: 51s
+[2026-05-13 11:59:06]   Epoch 3 | Batch 2200/2500 (88%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 44s
+[2026-05-13 11:59:14]   Epoch 3 | Batch 2250/2500 (90%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 36s
+[2026-05-13 11:59:21]   Epoch 3 | Batch 2300/2500 (92%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 29s
+[2026-05-13 11:59:28]   Epoch 3 | Batch 2350/2500 (94%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 22s
+[2026-05-13 11:59:35]   Epoch 3 | Batch 2400/2500 (96%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 15s
+[2026-05-13 11:59:43]   Epoch 3 | Batch 2450/2500 (98%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 7s
+[2026-05-13 11:59:50]   Epoch 3 | Batch 2500/2500 (100%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 0s
+[2026-05-13 11:59:51] [+] Chunk 10 | Epoch 3 DONE | Avg Loss: 0.0008 | Time: 365s
+[2026-05-13 11:59:51] Saving model weights...
+[2026-05-13 11:59:52] Weights saved to pipeline_artifacts\unet_stress_predictor.pth
+[2026-05-13 11:59:52] Exporting ONNX model for production...
+[2026-05-13 11:59:59] ONNX exported to deployment\unet_stress.onnx
+[2026-05-13 11:59:59] [OK] Chunk 10 COMPLETE. Next chunk: 11 (images 220000 to 239999)
+[2026-05-13 12:02:31] === Session started at 2026-05-13 12:02:31 ===
+[2026-05-13 12:02:31] --- Resuming Incremental Training (Chunk 11, Epoch 1) ---
+[2026-05-13 12:02:31] Reading 3.8GB nested dataset into RAM (takes ~25 seconds)...
+[2026-05-13 12:03:08] Found 270794 valid INP/OUT image pairs in memory!
+[2026-05-13 12:03:08] Loading chunk 11: pairs 220000 to 240000 (20000 images)...
+[2026-05-13 12:03:08] Loading existing weights from pipeline_artifacts\unet_stress_predictor.pth...
+[2026-05-13 12:03:11] --- Epoch 1/3 starting (2500 batches) ---
+[2026-05-13 12:03:19]   Epoch 1 | Batch 50/2500 (2%) | Loss: 0.0012 | Avg: 0.0008 | ETA: 400s
+[2026-05-13 12:03:27]   Epoch 1 | Batch 100/2500 (4%) | Loss: 0.0011 | Avg: 0.0008 | ETA: 369s
+[2026-05-13 12:03:34]   Epoch 1 | Batch 150/2500 (6%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 354s
+[2026-05-13 12:03:41]   Epoch 1 | Batch 200/2500 (8%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 343s
+[2026-05-13 12:03:48]   Epoch 1 | Batch 250/2500 (10%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 333s
+[2026-05-13 12:03:55]   Epoch 1 | Batch 300/2500 (12%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 325s
+[2026-05-13 12:04:03]   Epoch 1 | Batch 350/2500 (14%) | Loss: 0.0004 | Avg: 0.0008 | ETA: 317s
+[2026-05-13 12:04:10]   Epoch 1 | Batch 400/2500 (16%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 309s
+[2026-05-13 12:04:17]   Epoch 1 | Batch 450/2500 (18%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 301s
+[2026-05-13 12:05:16] === Session started at 2026-05-13 12:05:16 ===
+[2026-05-13 12:05:16] --- Starting FULL DATASET Training (Epoch 1) ---
+[2026-05-13 12:05:16] Reading 3.8GB nested dataset into RAM (takes ~25 seconds)...
+[2026-05-13 12:05:55] Found 270794 valid INP/OUT image pairs in memory!
+[2026-05-13 12:05:55] Found 270794 valid INP/OUT image pairs in memory!
+[2026-05-13 12:05:55] Preparing to train on all 50794 remaining images together...
+[2026-05-13 12:05:56] Loading existing weights from pipeline_artifacts\unet_stress_predictor.pth...
+[2026-05-13 12:05:59] --- Epoch 1/5 starting (4233 batches) ---
+[2026-05-13 12:06:10]   Epoch 1 | Batch 50/4233 (1%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 946s
+[2026-05-13 12:06:20]   Epoch 1 | Batch 100/4233 (2%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 898s
+[2026-05-13 12:06:31]   Epoch 1 | Batch 150/4233 (4%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 876s
+[2026-05-13 12:06:41]   Epoch 1 | Batch 200/4233 (5%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 860s
+[2026-05-13 12:06:52]   Epoch 1 | Batch 250/4233 (6%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 847s
+[2026-05-13 12:07:03]   Epoch 1 | Batch 300/4233 (7%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 837s
+[2026-05-13 12:07:13]   Epoch 1 | Batch 350/4233 (8%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 826s
+[2026-05-13 12:07:24]   Epoch 1 | Batch 400/4233 (9%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 814s
+[2026-05-13 12:07:34]   Epoch 1 | Batch 450/4233 (11%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 802s
+[2026-05-13 12:07:45]   Epoch 1 | Batch 500/4233 (12%) | Loss: 0.0012 | Avg: 0.0008 | ETA: 791s
+[2026-05-13 12:07:46] [Checkpoint] Batch 500 saved.
+[2026-05-13 12:07:56]   Epoch 1 | Batch 550/4233 (13%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 786s
+[2026-05-13 12:08:07]   Epoch 1 | Batch 600/4233 (14%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 775s
+[2026-05-13 12:08:17]   Epoch 1 | Batch 650/4233 (15%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 763s
+[2026-05-13 12:08:28]   Epoch 1 | Batch 700/4233 (17%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 752s
+[2026-05-13 12:08:38]   Epoch 1 | Batch 750/4233 (18%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 741s
+[2026-05-13 12:08:49]   Epoch 1 | Batch 800/4233 (19%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 729s
+[2026-05-13 12:08:59]   Epoch 1 | Batch 850/4233 (20%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 719s
+[2026-05-13 12:09:10]   Epoch 1 | Batch 900/4233 (21%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 708s
+[2026-05-13 12:09:20]   Epoch 1 | Batch 950/4233 (22%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 697s
+[2026-05-13 12:09:31]   Epoch 1 | Batch 1000/4233 (24%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 687s
+[2026-05-13 12:09:33] [Checkpoint] Batch 1000 saved.
+[2026-05-13 12:09:44]   Epoch 1 | Batch 1050/4233 (25%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 684s
+[2026-05-13 12:09:55]   Epoch 1 | Batch 1100/4233 (26%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 674s
+[2026-05-13 12:10:06]   Epoch 1 | Batch 1150/4233 (27%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 663s
+[2026-05-13 12:10:17]   Epoch 1 | Batch 1200/4233 (28%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 653s
+[2026-05-13 12:10:28]   Epoch 1 | Batch 1250/4233 (30%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 642s
+[2026-05-13 12:10:39]   Epoch 1 | Batch 1300/4233 (31%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 632s
+[2026-05-13 12:10:50]   Epoch 1 | Batch 1350/4233 (32%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 621s
+[2026-05-13 12:11:00]   Epoch 1 | Batch 1400/4233 (33%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 611s
+[2026-05-13 12:11:11]   Epoch 1 | Batch 1450/4233 (34%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 600s
+[2026-05-13 12:11:23]   Epoch 1 | Batch 1500/4233 (35%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 591s
+[2026-05-13 12:11:23] [Checkpoint] Batch 1500 saved.
+[2026-05-13 12:11:35]   Epoch 1 | Batch 1550/4233 (37%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 581s
+[2026-05-13 12:11:46]   Epoch 1 | Batch 1600/4233 (38%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 571s
+[2026-05-13 12:11:57]   Epoch 1 | Batch 1650/4233 (39%) | Loss: 0.0013 | Avg: 0.0008 | ETA: 561s
+[2026-05-13 12:12:08]   Epoch 1 | Batch 1700/4233 (40%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 551s
+[2026-05-13 12:12:20]   Epoch 1 | Batch 1750/4233 (41%) | Loss: 0.0011 | Avg: 0.0008 | ETA: 540s
+[2026-05-13 12:12:31]   Epoch 1 | Batch 1800/4233 (43%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 531s
+[2026-05-13 12:12:43]   Epoch 1 | Batch 1850/4233 (44%) | Loss: 0.0011 | Avg: 0.0008 | ETA: 520s
+[2026-05-13 12:12:55]   Epoch 1 | Batch 1900/4233 (45%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 511s
+[2026-05-13 12:13:08]   Epoch 1 | Batch 1950/4233 (46%) | Loss: 0.0012 | Avg: 0.0008 | ETA: 503s
+[2026-05-13 12:13:22]   Epoch 1 | Batch 2000/4233 (47%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 495s
+[2026-05-13 12:13:24] [Checkpoint] Batch 2000 saved.
+[2026-05-13 12:13:36]   Epoch 1 | Batch 2050/4233 (48%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 487s
+[2026-05-13 12:13:47]   Epoch 1 | Batch 2100/4233 (50%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 476s
+[2026-05-13 12:13:59]   Epoch 1 | Batch 2150/4233 (51%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 465s
+[2026-05-13 12:14:10]   Epoch 1 | Batch 2200/4233 (52%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 454s
+[2026-05-13 12:14:21]   Epoch 1 | Batch 2250/4233 (53%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 443s
+[2026-05-13 12:14:32]   Epoch 1 | Batch 2300/4233 (54%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 432s
+[2026-05-13 12:14:44]   Epoch 1 | Batch 2350/4233 (56%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 421s
+[2026-05-13 12:14:55]   Epoch 1 | Batch 2400/4233 (57%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 410s
+[2026-05-13 12:15:06]   Epoch 1 | Batch 2450/4233 (58%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 398s
+[2026-05-13 12:15:17]   Epoch 1 | Batch 2500/4233 (59%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 387s
+[2026-05-13 12:15:19] [Checkpoint] Batch 2500 saved.
+[2026-05-13 12:15:31]   Epoch 1 | Batch 2550/4233 (60%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 377s
+[2026-05-13 12:15:42]   Epoch 1 | Batch 2600/4233 (61%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 366s
+[2026-05-13 12:15:53]   Epoch 1 | Batch 2650/4233 (63%) | Loss: 0.0011 | Avg: 0.0008 | ETA: 355s
+[2026-05-13 12:16:04]   Epoch 1 | Batch 2700/4233 (64%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 344s
+[2026-05-13 12:16:15]   Epoch 1 | Batch 2750/4233 (65%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 332s
+[2026-05-13 12:16:26]   Epoch 1 | Batch 2800/4233 (66%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 321s
+[2026-05-13 12:16:37]   Epoch 1 | Batch 2850/4233 (67%) | Loss: 0.0011 | Avg: 0.0008 | ETA: 310s
+[2026-05-13 12:16:48]   Epoch 1 | Batch 2900/4233 (69%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 299s
+[2026-05-13 12:17:00]   Epoch 1 | Batch 2950/4233 (70%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 287s
+[2026-05-13 12:17:11]   Epoch 1 | Batch 3000/4233 (71%) | Loss: 0.0013 | Avg: 0.0008 | ETA: 276s
+[2026-05-13 12:17:11] [Checkpoint] Batch 3000 saved.
+[2026-05-13 12:17:22]   Epoch 1 | Batch 3050/4233 (72%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 265s
+[2026-05-13 12:17:34]   Epoch 1 | Batch 3100/4233 (73%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 254s
+[2026-05-13 12:17:45]   Epoch 1 | Batch 3150/4233 (74%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 243s
+[2026-05-13 12:17:56]   Epoch 1 | Batch 3200/4233 (76%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 231s
+[2026-05-13 12:18:06]   Epoch 1 | Batch 3250/4233 (77%) | Loss: 0.0013 | Avg: 0.0008 | ETA: 220s
+[2026-05-13 12:18:17]   Epoch 1 | Batch 3300/4233 (78%) | Loss: 0.0005 | Avg: 0.0008 | ETA: 209s
+[2026-05-13 12:18:28]   Epoch 1 | Batch 3350/4233 (79%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 198s
+[2026-05-13 12:18:39]   Epoch 1 | Batch 3400/4233 (80%) | Loss: 0.0012 | Avg: 0.0008 | ETA: 186s
+[2026-05-13 12:18:50]   Epoch 1 | Batch 3450/4233 (82%) | Loss: 0.0011 | Avg: 0.0008 | ETA: 175s
+[2026-05-13 12:19:02]   Epoch 1 | Batch 3500/4233 (83%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 164s
+[2026-05-13 12:19:02] [Checkpoint] Batch 3500 saved.
+[2026-05-13 12:19:13]   Epoch 1 | Batch 3550/4233 (84%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 153s
+[2026-05-13 12:19:25]   Epoch 1 | Batch 3600/4233 (85%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 142s
+[2026-05-13 12:19:36]   Epoch 1 | Batch 3650/4233 (86%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 131s
+[2026-05-13 12:19:47]   Epoch 1 | Batch 3700/4233 (87%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 119s
+[2026-05-13 12:19:58]   Epoch 1 | Batch 3750/4233 (89%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 108s
+[2026-05-13 12:20:10]   Epoch 1 | Batch 3800/4233 (90%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 97s
+[2026-05-13 12:20:21]   Epoch 1 | Batch 3850/4233 (91%) | Loss: 0.0012 | Avg: 0.0008 | ETA: 86s
+[2026-05-13 12:20:32]   Epoch 1 | Batch 3900/4233 (92%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 75s
+[2026-05-13 12:20:43]   Epoch 1 | Batch 3950/4233 (93%) | Loss: 0.0006 | Avg: 0.0008 | ETA: 63s
+[2026-05-13 12:20:54]   Epoch 1 | Batch 4000/4233 (94%) | Loss: 0.0010 | Avg: 0.0008 | ETA: 52s
+[2026-05-13 12:20:54] [Checkpoint] Batch 4000 saved.
+[2026-05-13 12:21:05]   Epoch 1 | Batch 4050/4233 (96%) | Loss: 0.0012 | Avg: 0.0008 | ETA: 41s
+[2026-05-13 12:21:16]   Epoch 1 | Batch 4100/4233 (97%) | Loss: 0.0007 | Avg: 0.0008 | ETA: 30s
+[2026-05-13 12:21:27]   Epoch 1 | Batch 4150/4233 (98%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 19s
+[2026-05-13 12:21:38]   Epoch 1 | Batch 4200/4233 (99%) | Loss: 0.0008 | Avg: 0.0008 | ETA: 7s
+[2026-05-13 12:21:46]   Epoch 1 | Batch 4233/4233 (100%) | Loss: 0.0009 | Avg: 0.0008 | ETA: 0s
+[2026-05-13 12:21:46] [+] Epoch 1 DONE | Avg Loss: 0.0008 | Time: 947s
+[2026-05-13 12:21:46] Updating ONNX export...
+[2026-05-13 12:21:48] --- Epoch 2/5 starting (4233 batches) ---
+[2026-05-13 12:22:00]   Epoch 2 | Batch 50/4233 (1%) | Loss: 0.0011 | Avg: 0.0007 | ETA: 962s
+[2026-05-13 12:22:11]   Epoch 2 | Batch 100/4233 (2%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 926s
+[2026-05-13 12:22:21]   Epoch 2 | Batch 150/4233 (4%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 905s
+[2026-05-13 12:22:32]   Epoch 2 | Batch 200/4233 (5%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 891s
+[2026-05-13 12:22:44]   Epoch 2 | Batch 250/4233 (6%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 885s
+[2026-05-13 12:22:55]   Epoch 2 | Batch 300/4233 (7%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 876s
+[2026-05-13 12:23:06]   Epoch 2 | Batch 350/4233 (8%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 867s
+[2026-05-13 12:23:17]   Epoch 2 | Batch 400/4233 (9%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 855s
+[2026-05-13 12:23:28]   Epoch 2 | Batch 450/4233 (11%) | Loss: 0.0011 | Avg: 0.0007 | ETA: 841s
+[2026-05-13 12:23:39]   Epoch 2 | Batch 500/4233 (12%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 829s
+[2026-05-13 12:23:39] [Checkpoint] Batch 500 saved.
+[2026-05-13 12:23:50]   Epoch 2 | Batch 550/4233 (13%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 819s
+[2026-05-13 12:24:02]   Epoch 2 | Batch 600/4233 (14%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 808s
+[2026-05-13 12:24:13]   Epoch 2 | Batch 650/4233 (15%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 797s
+[2026-05-13 12:24:24]   Epoch 2 | Batch 700/4233 (17%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 786s
+[2026-05-13 12:24:35]   Epoch 2 | Batch 750/4233 (18%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 774s
+[2026-05-13 12:24:46]   Epoch 2 | Batch 800/4233 (19%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 762s
+[2026-05-13 12:24:57]   Epoch 2 | Batch 850/4233 (20%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 751s
+[2026-05-13 12:25:08]   Epoch 2 | Batch 900/4233 (21%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 740s
+[2026-05-13 12:25:19]   Epoch 2 | Batch 950/4233 (22%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 729s
+[2026-05-13 12:25:30]   Epoch 2 | Batch 1000/4233 (24%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 717s
+[2026-05-13 12:25:30] [Checkpoint] Batch 1000 saved.
+[2026-05-13 12:25:41]   Epoch 2 | Batch 1050/4233 (25%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 706s
+[2026-05-13 12:25:52]   Epoch 2 | Batch 1100/4233 (26%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 694s
+[2026-05-13 12:26:03]   Epoch 2 | Batch 1150/4233 (27%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 683s
+[2026-05-13 12:26:14]   Epoch 2 | Batch 1200/4233 (28%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 671s
+[2026-05-13 12:26:24]   Epoch 2 | Batch 1250/4233 (30%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 659s
+[2026-05-13 12:26:36]   Epoch 2 | Batch 1300/4233 (31%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 649s
+[2026-05-13 12:26:47]   Epoch 2 | Batch 1350/4233 (32%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 638s
+[2026-05-13 12:26:58]   Epoch 2 | Batch 1400/4233 (33%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 627s
+[2026-05-13 12:27:09]   Epoch 2 | Batch 1450/4233 (34%) | Loss: 0.0011 | Avg: 0.0007 | ETA: 616s
+[2026-05-13 12:27:20]   Epoch 2 | Batch 1500/4233 (35%) | Loss: 0.0010 | Avg: 0.0007 | ETA: 605s
+[2026-05-13 12:27:20] [Checkpoint] Batch 1500 saved.
+[2026-05-13 12:27:31]   Epoch 2 | Batch 1550/4233 (37%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 594s
+[2026-05-13 12:27:42]   Epoch 2 | Batch 1600/4233 (38%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 583s
+[2026-05-13 12:27:54]   Epoch 2 | Batch 1650/4233 (39%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 572s
+[2026-05-13 12:28:05]   Epoch 2 | Batch 1700/4233 (40%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 561s
+[2026-05-13 12:28:16]   Epoch 2 | Batch 1750/4233 (41%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 550s
+[2026-05-13 12:28:27]   Epoch 2 | Batch 1800/4233 (43%) | Loss: 0.0010 | Avg: 0.0007 | ETA: 539s
+[2026-05-13 12:28:37]   Epoch 2 | Batch 1850/4233 (44%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 527s
+[2026-05-13 12:28:48]   Epoch 2 | Batch 1900/4233 (45%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 515s
+[2026-05-13 12:28:58]   Epoch 2 | Batch 1950/4233 (46%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 503s
+[2026-05-13 12:29:09]   Epoch 2 | Batch 2000/4233 (47%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 492s
+[2026-05-13 12:29:09] [Checkpoint] Batch 2000 saved.
+[2026-05-13 12:29:19]   Epoch 2 | Batch 2050/4233 (48%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 480s
+[2026-05-13 12:29:30]   Epoch 2 | Batch 2100/4233 (50%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 469s
+[2026-05-13 12:29:40]   Epoch 2 | Batch 2150/4233 (51%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 457s
+[2026-05-13 12:29:51]   Epoch 2 | Batch 2200/4233 (52%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 446s
+[2026-05-13 12:30:01]   Epoch 2 | Batch 2250/4233 (53%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 435s
+[2026-05-13 12:30:12]   Epoch 2 | Batch 2300/4233 (54%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 423s
+[2026-05-13 12:30:22]   Epoch 2 | Batch 2350/4233 (56%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 412s
+[2026-05-13 12:30:33]   Epoch 2 | Batch 2400/4233 (57%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 401s
+[2026-05-13 12:30:43]   Epoch 2 | Batch 2450/4233 (58%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 389s
+[2026-05-13 12:30:54]   Epoch 2 | Batch 2500/4233 (59%) | Loss: 0.0012 | Avg: 0.0007 | ETA: 378s
+[2026-05-13 12:30:54] [Checkpoint] Batch 2500 saved.
+[2026-05-13 12:31:04]   Epoch 2 | Batch 2550/4233 (60%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 367s
+[2026-05-13 12:31:15]   Epoch 2 | Batch 2600/4233 (61%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 356s
+[2026-05-13 12:31:25]   Epoch 2 | Batch 2650/4233 (63%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 345s
+[2026-05-13 12:31:36]   Epoch 2 | Batch 2700/4233 (64%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 334s
+[2026-05-13 12:31:46]   Epoch 2 | Batch 2750/4233 (65%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 323s
+[2026-05-13 12:31:57]   Epoch 2 | Batch 2800/4233 (66%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 311s
+[2026-05-13 12:32:07]   Epoch 2 | Batch 2850/4233 (67%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 300s
+[2026-05-13 12:32:18]   Epoch 2 | Batch 2900/4233 (69%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 289s
+[2026-05-13 12:32:28]   Epoch 2 | Batch 2950/4233 (70%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 278s
+[2026-05-13 12:32:39]   Epoch 2 | Batch 3000/4233 (71%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 267s
+[2026-05-13 12:32:39] [Checkpoint] Batch 3000 saved.
+[2026-05-13 12:32:49]   Epoch 2 | Batch 3050/4233 (72%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 256s
+[2026-05-13 12:33:00]   Epoch 2 | Batch 3100/4233 (73%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 245s
+[2026-05-13 12:33:10]   Epoch 2 | Batch 3150/4233 (74%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 235s
+[2026-05-13 12:33:21]   Epoch 2 | Batch 3200/4233 (76%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 224s
+[2026-05-13 12:33:31]   Epoch 2 | Batch 3250/4233 (77%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 213s
+[2026-05-13 12:33:42]   Epoch 2 | Batch 3300/4233 (78%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 202s
+[2026-05-13 12:33:52]   Epoch 2 | Batch 3350/4233 (79%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 191s
+[2026-05-13 12:34:03]   Epoch 2 | Batch 3400/4233 (80%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 180s
+[2026-05-13 12:34:13]   Epoch 2 | Batch 3450/4233 (82%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 169s
+[2026-05-13 12:34:24]   Epoch 2 | Batch 3500/4233 (83%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 158s
+[2026-05-13 12:34:25] [Checkpoint] Batch 3500 saved.
+[2026-05-13 12:34:36]   Epoch 2 | Batch 3550/4233 (84%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 148s
+[2026-05-13 12:34:46]   Epoch 2 | Batch 3600/4233 (85%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 137s
+[2026-05-13 12:34:57]   Epoch 2 | Batch 3650/4233 (86%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 126s
+[2026-05-13 12:35:07]   Epoch 2 | Batch 3700/4233 (87%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 115s
+[2026-05-13 12:35:18]   Epoch 2 | Batch 3750/4233 (89%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 104s
+[2026-05-13 12:35:30]   Epoch 2 | Batch 3800/4233 (90%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 94s
+[2026-05-13 12:35:42]   Epoch 2 | Batch 3850/4233 (91%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 83s
+[2026-05-13 12:35:54]   Epoch 2 | Batch 3900/4233 (92%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 72s
+[2026-05-13 12:36:04]   Epoch 2 | Batch 3950/4233 (93%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 61s
+[2026-05-13 12:36:15]   Epoch 2 | Batch 4000/4233 (94%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 50s
+[2026-05-13 12:36:15] [Checkpoint] Batch 4000 saved.
+[2026-05-13 12:36:25]   Epoch 2 | Batch 4050/4233 (96%) | Loss: 0.0011 | Avg: 0.0007 | ETA: 40s
+[2026-05-13 12:36:36]   Epoch 2 | Batch 4100/4233 (97%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 29s
+[2026-05-13 12:36:47]   Epoch 2 | Batch 4150/4233 (98%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 18s
+[2026-05-13 12:36:57]   Epoch 2 | Batch 4200/4233 (99%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 7s
+[2026-05-13 12:37:04]   Epoch 2 | Batch 4233/4233 (100%) | Loss: 0.0014 | Avg: 0.0007 | ETA: 0s
+[2026-05-13 12:37:04] [+] Epoch 2 DONE | Avg Loss: 0.0007 | Time: 916s
+[2026-05-13 12:37:04] Updating ONNX export...
+[2026-05-13 12:37:05] --- Epoch 3/5 starting (4233 batches) ---
+[2026-05-13 12:37:15]   Epoch 3 | Batch 50/4233 (1%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 878s
+[2026-05-13 12:37:26]   Epoch 3 | Batch 100/4233 (2%) | Loss: 0.0014 | Avg: 0.0007 | ETA: 868s
+[2026-05-13 12:37:36]   Epoch 3 | Batch 150/4233 (4%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 857s
+[2026-05-13 12:37:47]   Epoch 3 | Batch 200/4233 (5%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 846s
+[2026-05-13 12:37:57]   Epoch 3 | Batch 250/4233 (6%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 836s
+[2026-05-13 12:38:08]   Epoch 3 | Batch 300/4233 (7%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 825s
+[2026-05-13 12:38:18]   Epoch 3 | Batch 350/4233 (8%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 818s
+[2026-05-13 12:38:29]   Epoch 3 | Batch 400/4233 (9%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 811s
+[2026-05-13 12:38:41]   Epoch 3 | Batch 450/4233 (11%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 805s
+[2026-05-13 12:38:52]   Epoch 3 | Batch 500/4233 (12%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 797s
+[2026-05-13 12:38:52] [Checkpoint] Batch 500 saved.
+[2026-05-13 12:39:03]   Epoch 3 | Batch 550/4233 (13%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 789s
+[2026-05-13 12:39:13]   Epoch 3 | Batch 600/4233 (14%) | Loss: 0.0013 | Avg: 0.0007 | ETA: 778s
+[2026-05-13 12:39:24]   Epoch 3 | Batch 650/4233 (15%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 768s
+[2026-05-13 12:39:36]   Epoch 3 | Batch 700/4233 (17%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 761s
+[2026-05-13 12:39:47]   Epoch 3 | Batch 750/4233 (18%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 752s
+[2026-05-13 12:39:58]   Epoch 3 | Batch 800/4233 (19%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 742s
+[2026-05-13 12:40:09]   Epoch 3 | Batch 850/4233 (20%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 732s
+[2026-05-13 12:40:19]   Epoch 3 | Batch 900/4233 (21%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 721s
+[2026-05-13 12:40:30]   Epoch 3 | Batch 950/4233 (22%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 709s
+[2026-05-13 12:40:41]   Epoch 3 | Batch 1000/4233 (24%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 698s
+[2026-05-13 12:40:41] [Checkpoint] Batch 1000 saved.
+[2026-05-13 12:40:52]   Epoch 3 | Batch 1050/4233 (25%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 687s
+[2026-05-13 12:41:03]   Epoch 3 | Batch 1100/4233 (26%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 677s
+[2026-05-13 12:41:13]   Epoch 3 | Batch 1150/4233 (27%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 667s
+[2026-05-13 12:41:24]   Epoch 3 | Batch 1200/4233 (28%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 656s
+[2026-05-13 12:41:35]   Epoch 3 | Batch 1250/4233 (30%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 646s
+[2026-05-13 12:41:46]   Epoch 3 | Batch 1300/4233 (31%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 635s
+[2026-05-13 12:41:57]   Epoch 3 | Batch 1350/4233 (32%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 625s
+[2026-05-13 12:42:08]   Epoch 3 | Batch 1400/4233 (33%) | Loss: 0.0010 | Avg: 0.0007 | ETA: 614s
+[2026-05-13 12:42:19]   Epoch 3 | Batch 1450/4233 (34%) | Loss: 0.0010 | Avg: 0.0007 | ETA: 603s
+[2026-05-13 12:42:30]   Epoch 3 | Batch 1500/4233 (35%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 592s
+[2026-05-13 12:42:30] [Checkpoint] Batch 1500 saved.
+[2026-05-13 12:42:41]   Epoch 3 | Batch 1550/4233 (37%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 581s
+[2026-05-13 12:42:51]   Epoch 3 | Batch 1600/4233 (38%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 570s
+[2026-05-13 12:43:01]   Epoch 3 | Batch 1650/4233 (39%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 558s
+[2026-05-13 12:43:12]   Epoch 3 | Batch 1700/4233 (40%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 547s
+[2026-05-13 12:43:22]   Epoch 3 | Batch 1750/4233 (41%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 536s
+[2026-05-13 12:43:33]   Epoch 3 | Batch 1800/4233 (43%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 525s
+[2026-05-13 12:43:43]   Epoch 3 | Batch 1850/4233 (44%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 514s
+[2026-05-13 12:43:54]   Epoch 3 | Batch 1900/4233 (45%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 502s
+[2026-05-13 12:44:04]   Epoch 3 | Batch 1950/4233 (46%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 491s
+[2026-05-13 12:44:15]   Epoch 3 | Batch 2000/4233 (47%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 480s
+[2026-05-13 12:44:15] [Checkpoint] Batch 2000 saved.
+[2026-05-13 12:44:26]   Epoch 3 | Batch 2050/4233 (48%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 469s
+[2026-05-13 12:44:36]   Epoch 3 | Batch 2100/4233 (50%) | Loss: 0.0010 | Avg: 0.0007 | ETA: 458s
+[2026-05-13 12:44:47]   Epoch 3 | Batch 2150/4233 (51%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 447s
+[2026-05-13 12:44:57]   Epoch 3 | Batch 2200/4233 (52%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 436s
+[2026-05-13 12:45:08]   Epoch 3 | Batch 2250/4233 (53%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 425s
+[2026-05-13 12:45:18]   Epoch 3 | Batch 2300/4233 (54%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 415s
+[2026-05-13 12:45:28]   Epoch 3 | Batch 2350/4233 (56%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 404s
+[2026-05-13 12:45:39]   Epoch 3 | Batch 2400/4233 (57%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 393s
+[2026-05-13 12:45:49]   Epoch 3 | Batch 2450/4233 (58%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 382s
+[2026-05-13 12:46:00]   Epoch 3 | Batch 2500/4233 (59%) | Loss: 0.0010 | Avg: 0.0007 | ETA: 371s
+[2026-05-13 12:46:00] [Checkpoint] Batch 2500 saved.
+[2026-05-13 12:46:11]   Epoch 3 | Batch 2550/4233 (60%) | Loss: 0.0010 | Avg: 0.0007 | ETA: 360s
+[2026-05-13 12:46:21]   Epoch 3 | Batch 2600/4233 (61%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 349s
+[2026-05-13 12:46:32]   Epoch 3 | Batch 2650/4233 (63%) | Loss: 0.0011 | Avg: 0.0007 | ETA: 339s
+[2026-05-13 12:46:42]   Epoch 3 | Batch 2700/4233 (64%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 328s
+[2026-05-13 12:46:53]   Epoch 3 | Batch 2750/4233 (65%) | Loss: 0.0011 | Avg: 0.0007 | ETA: 317s
+[2026-05-13 12:47:04]   Epoch 3 | Batch 2800/4233 (66%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 307s
+[2026-05-13 12:47:15]   Epoch 3 | Batch 2850/4233 (67%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 296s
+[2026-05-13 12:47:25]   Epoch 3 | Batch 2900/4233 (69%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 285s
+[2026-05-13 12:47:36]   Epoch 3 | Batch 2950/4233 (70%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 275s
+[2026-05-13 12:47:47]   Epoch 3 | Batch 3000/4233 (71%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 264s
+[2026-05-13 12:47:47] [Checkpoint] Batch 3000 saved.
+[2026-05-13 12:47:58]   Epoch 3 | Batch 3050/4233 (72%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 253s
+[2026-05-13 12:48:09]   Epoch 3 | Batch 3100/4233 (73%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 243s
+[2026-05-13 12:48:20]   Epoch 3 | Batch 3150/4233 (74%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 232s
+[2026-05-13 12:48:31]   Epoch 3 | Batch 3200/4233 (76%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 222s
+[2026-05-13 12:48:42]   Epoch 3 | Batch 3250/4233 (77%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 211s
+[2026-05-13 12:48:53]   Epoch 3 | Batch 3300/4233 (78%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 200s
+[2026-05-13 12:49:04]   Epoch 3 | Batch 3350/4233 (79%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 190s
+[2026-05-13 12:49:15]   Epoch 3 | Batch 3400/4233 (80%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 179s
+[2026-05-13 12:49:26]   Epoch 3 | Batch 3450/4233 (82%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 168s
+[2026-05-13 12:49:38]   Epoch 3 | Batch 3500/4233 (83%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 158s
+[2026-05-13 12:49:39] [Checkpoint] Batch 3500 saved.
+[2026-05-13 12:49:50]   Epoch 3 | Batch 3550/4233 (84%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 147s
+[2026-05-13 12:50:01]   Epoch 3 | Batch 3600/4233 (85%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 137s
+[2026-05-13 12:50:12]   Epoch 3 | Batch 3650/4233 (86%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 126s
+[2026-05-13 12:50:23]   Epoch 3 | Batch 3700/4233 (87%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 115s
+[2026-05-13 12:50:34]   Epoch 3 | Batch 3750/4233 (89%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 104s
+[2026-05-13 12:50:46]   Epoch 3 | Batch 3800/4233 (90%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 94s
+[2026-05-13 12:50:56]   Epoch 3 | Batch 3850/4233 (91%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 83s
+[2026-05-13 12:51:07]   Epoch 3 | Batch 3900/4233 (92%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 72s
+[2026-05-13 12:51:17]   Epoch 3 | Batch 3950/4233 (93%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 61s
+[2026-05-13 12:51:28]   Epoch 3 | Batch 4000/4233 (94%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 50s
+[2026-05-13 12:51:28] [Checkpoint] Batch 4000 saved.
+[2026-05-13 12:51:39]   Epoch 3 | Batch 4050/4233 (96%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 39s
+[2026-05-13 12:51:50]   Epoch 3 | Batch 4100/4233 (97%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 29s
+[2026-05-13 12:52:01]   Epoch 3 | Batch 4150/4233 (98%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 18s
+[2026-05-13 12:52:13]   Epoch 3 | Batch 4200/4233 (99%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 7s
+[2026-05-13 12:52:20]   Epoch 3 | Batch 4233/4233 (100%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 0s
+[2026-05-13 12:52:20] [+] Epoch 3 DONE | Avg Loss: 0.0007 | Time: 916s
+[2026-05-13 12:52:20] Updating ONNX export...
+[2026-05-13 12:52:22] --- Epoch 4/5 starting (4233 batches) ---
+[2026-05-13 12:52:34]   Epoch 4 | Batch 50/4233 (1%) | Loss: 0.0010 | Avg: 0.0006 | ETA: 963s
+[2026-05-13 12:52:45]   Epoch 4 | Batch 100/4233 (2%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 931s
+[2026-05-13 12:52:56]   Epoch 4 | Batch 150/4233 (4%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 915s
+[2026-05-13 12:53:08]   Epoch 4 | Batch 200/4233 (5%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 917s
+[2026-05-13 12:53:19]   Epoch 4 | Batch 250/4233 (6%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 906s
+[2026-05-13 12:53:30]   Epoch 4 | Batch 300/4233 (7%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 891s
+[2026-05-13 12:53:41]   Epoch 4 | Batch 350/4233 (8%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 875s
+[2026-05-13 12:53:52]   Epoch 4 | Batch 400/4233 (9%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 863s
+[2026-05-13 12:54:03]   Epoch 4 | Batch 450/4233 (11%) | Loss: 0.0009 | Avg: 0.0006 | ETA: 851s
+[2026-05-13 12:54:15]   Epoch 4 | Batch 500/4233 (12%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 839s
+[2026-05-13 12:54:15] [Checkpoint] Batch 500 saved.
+[2026-05-13 12:54:26]   Epoch 4 | Batch 550/4233 (13%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 827s
+[2026-05-13 12:54:37]   Epoch 4 | Batch 600/4233 (14%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 815s
+[2026-05-13 12:54:48]   Epoch 4 | Batch 650/4233 (15%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 802s
+[2026-05-13 12:54:59]   Epoch 4 | Batch 700/4233 (17%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 790s
+[2026-05-13 12:55:10]   Epoch 4 | Batch 750/4233 (18%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 779s
+[2026-05-13 12:55:21]   Epoch 4 | Batch 800/4233 (19%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 766s
+[2026-05-13 12:55:32]   Epoch 4 | Batch 850/4233 (20%) | Loss: 0.0009 | Avg: 0.0006 | ETA: 754s
+[2026-05-13 12:55:43]   Epoch 4 | Batch 900/4233 (21%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 743s
+[2026-05-13 12:55:54]   Epoch 4 | Batch 950/4233 (22%) | Loss: 0.0010 | Avg: 0.0006 | ETA: 731s
+[2026-05-13 12:56:05]   Epoch 4 | Batch 1000/4233 (24%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 719s
+[2026-05-13 12:56:05] [Checkpoint] Batch 1000 saved.
+[2026-05-13 12:56:16]   Epoch 4 | Batch 1050/4233 (25%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 708s
+[2026-05-13 12:56:27]   Epoch 4 | Batch 1100/4233 (26%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 697s
+[2026-05-13 12:56:38]   Epoch 4 | Batch 1150/4233 (27%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 686s
+[2026-05-13 12:56:50]   Epoch 4 | Batch 1200/4233 (28%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 677s
+[2026-05-13 12:57:02]   Epoch 4 | Batch 1250/4233 (30%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 667s
+[2026-05-13 12:57:14]   Epoch 4 | Batch 1300/4233 (31%) | Loss: 0.0008 | Avg: 0.0007 | ETA: 658s
+[2026-05-13 12:57:25]   Epoch 4 | Batch 1350/4233 (32%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 647s
+[2026-05-13 12:57:37]   Epoch 4 | Batch 1400/4233 (33%) | Loss: 0.0010 | Avg: 0.0007 | ETA: 637s
+[2026-05-13 12:57:49]   Epoch 4 | Batch 1450/4233 (34%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 627s
+[2026-05-13 12:58:00]   Epoch 4 | Batch 1500/4233 (35%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 615s
+[2026-05-13 12:58:00] [Checkpoint] Batch 1500 saved.
+[2026-05-13 12:58:11]   Epoch 4 | Batch 1550/4233 (37%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 604s
+[2026-05-13 12:58:22]   Epoch 4 | Batch 1600/4233 (38%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 592s
+[2026-05-13 12:58:33]   Epoch 4 | Batch 1650/4233 (39%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 581s
+[2026-05-13 12:58:44]   Epoch 4 | Batch 1700/4233 (40%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 569s
+[2026-05-13 12:58:55]   Epoch 4 | Batch 1750/4233 (41%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 557s
+[2026-05-13 12:59:06]   Epoch 4 | Batch 1800/4233 (43%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 546s
+[2026-05-13 12:59:17]   Epoch 4 | Batch 1850/4233 (44%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 534s
+[2026-05-13 12:59:28]   Epoch 4 | Batch 1900/4233 (45%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 523s
+[2026-05-13 12:59:39]   Epoch 4 | Batch 1950/4233 (46%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 511s
+[2026-05-13 12:59:50]   Epoch 4 | Batch 2000/4233 (47%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 500s
+[2026-05-13 12:59:50] [Checkpoint] Batch 2000 saved.
+[2026-05-13 13:00:01]   Epoch 4 | Batch 2050/4233 (48%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 488s
+[2026-05-13 13:00:12]   Epoch 4 | Batch 2100/4233 (50%) | Loss: 0.0010 | Avg: 0.0007 | ETA: 477s
+[2026-05-13 13:00:23]   Epoch 4 | Batch 2150/4233 (51%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 466s
+[2026-05-13 13:00:34]   Epoch 4 | Batch 2200/4233 (52%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 455s
+[2026-05-13 13:00:45]   Epoch 4 | Batch 2250/4233 (53%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 443s
+[2026-05-13 13:00:56]   Epoch 4 | Batch 2300/4233 (54%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 432s
+[2026-05-13 13:01:07]   Epoch 4 | Batch 2350/4233 (56%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 421s
+[2026-05-13 13:01:18]   Epoch 4 | Batch 2400/4233 (57%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 409s
+[2026-05-13 13:01:29]   Epoch 4 | Batch 2450/4233 (58%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 398s
+[2026-05-13 13:01:40]   Epoch 4 | Batch 2500/4233 (59%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 386s
+[2026-05-13 13:01:40] [Checkpoint] Batch 2500 saved.
+[2026-05-13 13:01:51]   Epoch 4 | Batch 2550/4233 (60%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 375s
+[2026-05-13 13:02:02]   Epoch 4 | Batch 2600/4233 (61%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 364s
+[2026-05-13 13:02:13]   Epoch 4 | Batch 2650/4233 (63%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 353s
+[2026-05-13 13:02:24]   Epoch 4 | Batch 2700/4233 (64%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 342s
+[2026-05-13 13:02:35]   Epoch 4 | Batch 2750/4233 (65%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 331s
+[2026-05-13 13:02:47]   Epoch 4 | Batch 2800/4233 (66%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 320s
+[2026-05-13 13:02:58]   Epoch 4 | Batch 2850/4233 (67%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 308s
+[2026-05-13 13:03:09]   Epoch 4 | Batch 2900/4233 (69%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 297s
+[2026-05-13 13:03:20]   Epoch 4 | Batch 2950/4233 (70%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 286s
+[2026-05-13 13:03:31]   Epoch 4 | Batch 3000/4233 (71%) | Loss: 0.0011 | Avg: 0.0007 | ETA: 275s
+[2026-05-13 13:03:31] [Checkpoint] Batch 3000 saved.
+[2026-05-13 13:03:42]   Epoch 4 | Batch 3050/4233 (72%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 264s
+[2026-05-13 13:03:53]   Epoch 4 | Batch 3100/4233 (73%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 253s
+[2026-05-13 13:04:04]   Epoch 4 | Batch 3150/4233 (74%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 241s
+[2026-05-13 13:04:15]   Epoch 4 | Batch 3200/4233 (76%) | Loss: 0.0016 | Avg: 0.0007 | ETA: 230s
+[2026-05-13 13:04:26]   Epoch 4 | Batch 3250/4233 (77%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 219s
+[2026-05-13 13:04:37]   Epoch 4 | Batch 3300/4233 (78%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 208s
+[2026-05-13 13:04:49]   Epoch 4 | Batch 3350/4233 (79%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 197s
+[2026-05-13 13:05:01]   Epoch 4 | Batch 3400/4233 (80%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 186s
+[2026-05-13 13:05:14]   Epoch 4 | Batch 3450/4233 (82%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 175s
+[2026-05-13 13:05:34]   Epoch 4 | Batch 3500/4233 (83%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 166s
+[2026-05-13 13:05:41] [Checkpoint] Batch 3500 saved.
+[2026-05-13 13:05:54]   Epoch 4 | Batch 3550/4233 (84%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 156s
+[2026-05-13 13:06:10]   Epoch 4 | Batch 3600/4233 (85%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 146s
+[2026-05-13 13:06:28]   Epoch 4 | Batch 3650/4233 (86%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 135s
+[2026-05-13 13:06:40]   Epoch 4 | Batch 3700/4233 (87%) | Loss: 0.0004 | Avg: 0.0007 | ETA: 124s
+[2026-05-13 13:06:52]   Epoch 4 | Batch 3750/4233 (89%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 112s
+[2026-05-13 13:07:03]   Epoch 4 | Batch 3800/4233 (90%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 100s
+[2026-05-13 13:07:13]   Epoch 4 | Batch 3850/4233 (91%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 89s
+[2026-05-13 13:07:24]   Epoch 4 | Batch 3900/4233 (92%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 77s
+[2026-05-13 13:07:34]   Epoch 4 | Batch 3950/4233 (93%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 65s
+[2026-05-13 13:07:45]   Epoch 4 | Batch 4000/4233 (94%) | Loss: 0.0007 | Avg: 0.0007 | ETA: 54s
+[2026-05-13 13:07:45] [Checkpoint] Batch 4000 saved.
+[2026-05-13 13:07:56]   Epoch 4 | Batch 4050/4233 (96%) | Loss: 0.0011 | Avg: 0.0007 | ETA: 42s
+[2026-05-13 13:08:06]   Epoch 4 | Batch 4100/4233 (97%) | Loss: 0.0009 | Avg: 0.0007 | ETA: 31s
+[2026-05-13 13:08:17]   Epoch 4 | Batch 4150/4233 (98%) | Loss: 0.0006 | Avg: 0.0007 | ETA: 19s
+[2026-05-13 13:08:27]   Epoch 4 | Batch 4200/4233 (99%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 8s
+[2026-05-13 13:08:34]   Epoch 4 | Batch 4233/4233 (100%) | Loss: 0.0005 | Avg: 0.0007 | ETA: 0s
+[2026-05-13 13:08:34] [+] Epoch 4 DONE | Avg Loss: 0.0007 | Time: 972s
+[2026-05-13 13:08:34] Updating ONNX export...
+[2026-05-13 13:08:35] --- Epoch 5/5 starting (4233 batches) ---
+[2026-05-13 13:08:46]   Epoch 5 | Batch 50/4233 (1%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 879s
+[2026-05-13 13:08:56]   Epoch 5 | Batch 100/4233 (2%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 868s
+[2026-05-13 13:09:07]   Epoch 5 | Batch 150/4233 (4%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 858s
+[2026-05-13 13:09:17]   Epoch 5 | Batch 200/4233 (5%) | Loss: 0.0004 | Avg: 0.0006 | ETA: 847s
+[2026-05-13 13:09:28]   Epoch 5 | Batch 250/4233 (6%) | Loss: 0.0012 | Avg: 0.0006 | ETA: 836s
+[2026-05-13 13:09:38]   Epoch 5 | Batch 300/4233 (7%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 826s
+[2026-05-13 13:09:49]   Epoch 5 | Batch 350/4233 (8%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 815s
+[2026-05-13 13:09:59]   Epoch 5 | Batch 400/4233 (9%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 805s
+[2026-05-13 13:10:10]   Epoch 5 | Batch 450/4233 (11%) | Loss: 0.0009 | Avg: 0.0006 | ETA: 794s
+[2026-05-13 13:10:20]   Epoch 5 | Batch 500/4233 (12%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 784s
+[2026-05-13 13:10:20] [Checkpoint] Batch 500 saved.
+[2026-05-13 13:10:31]   Epoch 5 | Batch 550/4233 (13%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 774s
+[2026-05-13 13:10:41]   Epoch 5 | Batch 600/4233 (14%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 764s
+[2026-05-13 13:10:52]   Epoch 5 | Batch 650/4233 (15%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 753s
+[2026-05-13 13:11:02]   Epoch 5 | Batch 700/4233 (17%) | Loss: 0.0004 | Avg: 0.0006 | ETA: 743s
+[2026-05-13 13:11:13]   Epoch 5 | Batch 750/4233 (18%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 732s
+[2026-05-13 13:11:23]   Epoch 5 | Batch 800/4233 (19%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 722s
+[2026-05-13 13:11:34]   Epoch 5 | Batch 850/4233 (20%) | Loss: 0.0004 | Avg: 0.0006 | ETA: 711s
+[2026-05-13 13:11:44]   Epoch 5 | Batch 900/4233 (21%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 700s
+[2026-05-13 13:11:55]   Epoch 5 | Batch 950/4233 (22%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 690s
+[2026-05-13 13:12:05]   Epoch 5 | Batch 1000/4233 (24%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 679s
+[2026-05-13 13:12:05] [Checkpoint] Batch 1000 saved.
+[2026-05-13 13:12:16]   Epoch 5 | Batch 1050/4233 (25%) | Loss: 0.0009 | Avg: 0.0006 | ETA: 669s
+[2026-05-13 13:12:26]   Epoch 5 | Batch 1100/4233 (26%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 659s
+[2026-05-13 13:12:37]   Epoch 5 | Batch 1150/4233 (27%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 648s
+[2026-05-13 13:12:47]   Epoch 5 | Batch 1200/4233 (28%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 638s
+[2026-05-13 13:12:58]   Epoch 5 | Batch 1250/4233 (30%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 627s
+[2026-05-13 13:13:08]   Epoch 5 | Batch 1300/4233 (31%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 616s
+[2026-05-13 13:13:19]   Epoch 5 | Batch 1350/4233 (32%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 606s
+[2026-05-13 13:13:29]   Epoch 5 | Batch 1400/4233 (33%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 595s
+[2026-05-13 13:13:40]   Epoch 5 | Batch 1450/4233 (34%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 585s
+[2026-05-13 13:13:50]   Epoch 5 | Batch 1500/4233 (35%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 574s
+[2026-05-13 13:13:50] [Checkpoint] Batch 1500 saved.
+[2026-05-13 13:14:01]   Epoch 5 | Batch 1550/4233 (37%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 564s
+[2026-05-13 13:14:11]   Epoch 5 | Batch 1600/4233 (38%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 554s
+[2026-05-13 13:14:22]   Epoch 5 | Batch 1650/4233 (39%) | Loss: 0.0004 | Avg: 0.0006 | ETA: 543s
+[2026-05-13 13:14:32]   Epoch 5 | Batch 1700/4233 (40%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 533s
+[2026-05-13 13:14:43]   Epoch 5 | Batch 1750/4233 (41%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 522s
+[2026-05-13 13:14:53]   Epoch 5 | Batch 1800/4233 (43%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 511s
+[2026-05-13 13:15:04]   Epoch 5 | Batch 1850/4233 (44%) | Loss: 0.0004 | Avg: 0.0006 | ETA: 501s
+[2026-05-13 13:15:15]   Epoch 5 | Batch 1900/4233 (45%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 491s
+[2026-05-13 13:15:25]   Epoch 5 | Batch 1950/4233 (46%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 480s
+[2026-05-13 13:15:36]   Epoch 5 | Batch 2000/4233 (47%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 469s
+[2026-05-13 13:15:37] [Checkpoint] Batch 2000 saved.
+[2026-05-13 13:15:48]   Epoch 5 | Batch 2050/4233 (48%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 461s
+[2026-05-13 13:15:58]   Epoch 5 | Batch 2100/4233 (50%) | Loss: 0.0004 | Avg: 0.0006 | ETA: 450s
+[2026-05-13 13:16:09]   Epoch 5 | Batch 2150/4233 (51%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 439s
+[2026-05-13 13:16:19]   Epoch 5 | Batch 2200/4233 (52%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 429s
+[2026-05-13 13:16:30]   Epoch 5 | Batch 2250/4233 (53%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 418s
+[2026-05-13 13:16:40]   Epoch 5 | Batch 2300/4233 (54%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 408s
+[2026-05-13 13:16:51]   Epoch 5 | Batch 2350/4233 (56%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 397s
+[2026-05-13 13:17:01]   Epoch 5 | Batch 2400/4233 (57%) | Loss: 0.0004 | Avg: 0.0006 | ETA: 387s
+[2026-05-13 13:17:12]   Epoch 5 | Batch 2450/4233 (58%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 376s
+[2026-05-13 13:17:22]   Epoch 5 | Batch 2500/4233 (59%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 366s
+[2026-05-13 13:17:24] [Checkpoint] Batch 2500 saved.
+[2026-05-13 13:17:34]   Epoch 5 | Batch 2550/4233 (60%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 356s
+[2026-05-13 13:17:45]   Epoch 5 | Batch 2600/4233 (61%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 345s
+[2026-05-13 13:17:56]   Epoch 5 | Batch 2650/4233 (63%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 335s
+[2026-05-13 13:18:06]   Epoch 5 | Batch 2700/4233 (64%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 324s
+[2026-05-13 13:18:17]   Epoch 5 | Batch 2750/4233 (65%) | Loss: 0.0011 | Avg: 0.0006 | ETA: 314s
+[2026-05-13 13:18:28]   Epoch 5 | Batch 2800/4233 (66%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 303s
+[2026-05-13 13:18:38]   Epoch 5 | Batch 2850/4233 (67%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 293s
+[2026-05-13 13:18:49]   Epoch 5 | Batch 2900/4233 (69%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 282s
+[2026-05-13 13:19:00]   Epoch 5 | Batch 2950/4233 (70%) | Loss: 0.0004 | Avg: 0.0006 | ETA: 272s
+[2026-05-13 13:19:10]   Epoch 5 | Batch 3000/4233 (71%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 261s
+[2026-05-13 13:19:10] [Checkpoint] Batch 3000 saved.
+[2026-05-13 13:19:21]   Epoch 5 | Batch 3050/4233 (72%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 250s
+[2026-05-13 13:19:31]   Epoch 5 | Batch 3100/4233 (73%) | Loss: 0.0009 | Avg: 0.0006 | ETA: 240s
+[2026-05-13 13:19:42]   Epoch 5 | Batch 3150/4233 (74%) | Loss: 0.0004 | Avg: 0.0006 | ETA: 229s
+[2026-05-13 13:19:52]   Epoch 5 | Batch 3200/4233 (76%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 219s
+[2026-05-13 13:20:04]   Epoch 5 | Batch 3250/4233 (77%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 208s
+[2026-05-13 13:20:14]   Epoch 5 | Batch 3300/4233 (78%) | Loss: 0.0010 | Avg: 0.0006 | ETA: 198s
+[2026-05-13 13:20:25]   Epoch 5 | Batch 3350/4233 (79%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 187s
+[2026-05-13 13:20:36]   Epoch 5 | Batch 3400/4233 (80%) | Loss: 0.0005 | Avg: 0.0006 | ETA: 177s
+[2026-05-13 13:20:46]   Epoch 5 | Batch 3450/4233 (82%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 166s
+[2026-05-13 13:20:57]   Epoch 5 | Batch 3500/4233 (83%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 155s
+[2026-05-13 13:20:57] [Checkpoint] Batch 3500 saved.
+[2026-05-13 13:21:08]   Epoch 5 | Batch 3550/4233 (84%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 145s
+[2026-05-13 13:21:18]   Epoch 5 | Batch 3600/4233 (85%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 134s
+[2026-05-13 13:21:29]   Epoch 5 | Batch 3650/4233 (86%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 124s
+[2026-05-13 13:21:41]   Epoch 5 | Batch 3700/4233 (87%) | Loss: 0.0009 | Avg: 0.0006 | ETA: 113s
+[2026-05-13 13:21:52]   Epoch 5 | Batch 3750/4233 (89%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 103s
+[2026-05-13 13:22:04]   Epoch 5 | Batch 3800/4233 (90%) | Loss: 0.0009 | Avg: 0.0006 | ETA: 92s
+[2026-05-13 13:22:16]   Epoch 5 | Batch 3850/4233 (91%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 82s
+[2026-05-13 13:22:28]   Epoch 5 | Batch 3900/4233 (92%) | Loss: 0.0009 | Avg: 0.0006 | ETA: 71s
+[2026-05-13 13:22:40]   Epoch 5 | Batch 3950/4233 (93%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 61s
+[2026-05-13 13:22:52]   Epoch 5 | Batch 4000/4233 (94%) | Loss: 0.0003 | Avg: 0.0006 | ETA: 50s
+[2026-05-13 13:22:54] [Checkpoint] Batch 4000 saved.
+[2026-05-13 13:23:06]   Epoch 5 | Batch 4050/4233 (96%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 39s
+[2026-05-13 13:23:18]   Epoch 5 | Batch 4100/4233 (97%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 29s
+[2026-05-13 13:23:29]   Epoch 5 | Batch 4150/4233 (98%) | Loss: 0.0007 | Avg: 0.0006 | ETA: 18s
+[2026-05-13 13:23:40]   Epoch 5 | Batch 4200/4233 (99%) | Loss: 0.0006 | Avg: 0.0006 | ETA: 7s
+[2026-05-13 13:23:47]   Epoch 5 | Batch 4233/4233 (100%) | Loss: 0.0008 | Avg: 0.0006 | ETA: 0s
+[2026-05-13 13:23:47] [+] Epoch 5 DONE | Avg Loss: 0.0006 | Time: 912s
+[2026-05-13 13:23:47] Updating ONNX export...
+[2026-05-13 13:23:50] [COMPLETED] Full 10-Epoch training on 270,794 images finished!

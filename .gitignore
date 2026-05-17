@@ -1,0 +1,31 @@
+# Virtual Environment
+local_env/
+.venv/
+env/
+venv/
+ENV/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Datasets and Large Zip Files
+A dataset for machine learning research in the field of stress analyses of mechanical structures/
+A dataset for machine learning research in the field of stress analyses of mechanical structures.zip
+extracted_images/
+SimuStruct/simustruct_dataset/
+
+# Large Model Weights (exceeding 100MB GitHub limit)
+pipeline_artifacts/*.pth
+deployment/*.onnx
+deployment/*.onnx.data
+fem-stress-deployment/*.onnx
+fem-stress-deployment/*.onnx.data
+
+# OS generated files
+.DS_Store
+Thumbs.db
