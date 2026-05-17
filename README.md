@@ -85,7 +85,10 @@ To comply with GitHub's **100MB file limit** and ensure lightweight version cont
 *   **Model Weights ignored**: PyTorch checkpoints (`pipeline_artifacts/*.pth`) and ONNX runtimes (`deployment/*.onnx`, `fem-stress-deployment/*.onnx`) which average ~124MB each.
 
 ### 📥 Restoring Model Weights
-To run local inference, place your trained `unet_stress.onnx` and `unet_stress.onnx.data` into both the `deployment/` and `fem-stress-deployment/` directories prior to starting the web servers.
+To run local inference:
+1. Download the pre-trained weights (`unet_stress.onnx`, `unet_stress.onnx.data`, and `unet_stress_predictor.pth`) from the **[Latest GitHub Release](https://github.com/Devraj71/fem-stress-prediction/releases/latest)**.
+2. Place the `unet_stress.onnx` and `unet_stress.onnx.data` files into both the `deployment/` and `fem-stress-deployment/` directories prior to starting the web servers.
+3. Place the `unet_stress_predictor.pth` file inside `pipeline_artifacts/` if you wish to run the incremental training scripts.
 
 ---
 
